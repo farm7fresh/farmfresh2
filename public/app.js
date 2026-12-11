@@ -1,4 +1,4 @@
-const C = [
+var C = [
   ['fresh-cut', 'Fresh Cut Flowers', 'Cut this morning, in your hands by noon.'],
   ['seasonal', 'Seasonal Flowers', 'Whatever the season is giving us right now.'],
   ['imported', 'Imported Flowers', 'Air-freighted from growers we know by name.'],
