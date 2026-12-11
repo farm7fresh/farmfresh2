@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farm Fresh — Farm-grown flowers, cut to order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="bar caps">Cut to order • Farm-gate pricing • Same-day dispatch across Pune &amp; Mumbai</div>
+
+  <header>
+    <a class="logo" href="#home">FARM <small>FRESH</small></a>
+    <button class="nav-toggle caps" type="button" onclick="document.getElementById('main-nav').classList.toggle('open')">Menu</button>
+    <nav id="main-nav">
+      <a href="#shop">Shop all</a>
+      <a href="#shop/fresh-cut">Fresh cut</a>
+      <a href="#shop/seasonal">Seasonal</a>
+      <a href="#shop/imported">Imported</a>
+      <a href="#about">Our farm</a>
+      <a href="#wholesale">Wholesale</a>
+      <a href="#admin">Admin</a>
+      <a href="#cart" class="cart-pill">Cart (<span id="count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="dark">
+    <section class="boxes" style="padding:0">
+      <div>
+        <div class="logo">FARM <small>FRESH</small></div>
+        <p style="color:#cfd3cc;max-width:340px">Every stem carries a harvest date, a grade and a person who cut it.</p>
+        <p style="color:#cfd3cc">+91 76786 03509<br>hello@farmfresh.in</p>
+      </div>
+      <div>
+        <p class="caps" style="color:var(--gold)">Shop</p>
+        <p><a href="#shop">All flowers</a><br><a href="#shop/fresh-cut">Fresh cut</a><br><a href="#shop/arrangements">Custom arrangements</a><br><a href="#shop/wedding-event">Wedding &amp; Event</a></p>
+      </div>
+      <div>
+        <p class="caps" style="color:var(--gold)">Company</p>
+        <p><a href="#home">Home</a><br><a href="#about">Our farm</a><br><a href="#wholesale">Wholesale</a><br><a href="#cart">Cart</a><br><a href="#admin">Admin Panel</a></p>
+      </div>
+    </section>
+  </footer>
+
+  <a id="chat" class="btn" target="_blank" href="https://wa.me/917678603509">WhatsApp us</a>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="adm-modal" class="modal-backdrop" onclick="if(event.target===this)closeEditModal()">
+    <div class="modal" id="adm-modal-body"></div>
+  </div>
+
+    <script src="/custom-images.js"></script>
+  <script src="/products.js"></script>
+  <script src="/app.js"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</body>
+</html>
